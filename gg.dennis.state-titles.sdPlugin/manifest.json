@@ -1,0 +1,72 @@
+{
+	"Name": "State Title Debugging",
+	"Version": "0.1.0.0",
+	"Author": "DennisOnTheInternet",
+	"Actions": [
+		{
+			"Name": "Action-Title",
+			"UUID": "gg.dennis.state-titles.action-title",
+			"Icon": "imgs/actions/counter/icon",
+			"Tooltip": "Action with two states and an action-based title, changes state when pressed",
+			"PropertyInspectorPath": "ui/action-title.html",
+			"UserTitleEnabled": false,
+			"Controllers": [
+				"Keypad"
+			],
+			"States": [
+				{
+					"Image": "imgs/actions/counter/key",
+					"TitleAlignment": "middle"
+				},
+				{
+					"Image": "imgs/actions/counter/key_alt",
+					"TitleAlignment": "middle"
+				}
+			]
+		},
+		{
+			"Name": "Native-Title",
+			"UUID": "gg.dennis.state-titles.native-title",
+			"Icon": "imgs/actions/counter/icon",
+			"Tooltip": "Action with two states and a native title. Changes state when pressed",
+			"PropertyInspectorPath": "ui/native-title.html",
+			"Controllers": [
+				"Keypad"
+			],
+			"States": [
+				{
+					"Image": "imgs/actions/counter/key",
+					"TitleAlignment": "middle"
+				},
+				{
+					"Image": "imgs/actions/counter/key_alt",
+					"TitleAlignment": "middle"
+				}
+			]
+		}
+	],
+	"Category": "State Title Debugging",
+	"CategoryIcon": "imgs/plugin/category-icon",
+	"CodePath": "bin/plugin.js",
+	"Description": "Debugging plugin for Action State Titles",
+	"Icon": "imgs/plugin/marketplace",
+	"SDKVersion": 3,
+	"Software": {
+		"MinimumVersion": "6.9"
+	},
+	"OS": [
+		{
+			"Platform": "mac",
+			"MinimumVersion": "12"
+		},
+		{
+			"Platform": "windows",
+			"MinimumVersion": "10"
+		}
+	],
+	"Nodejs": {
+		"Version": "20",
+		"Debug": "enabled"
+	},
+	"UUID": "gg.dennis.state-titles"
+}
